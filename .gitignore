@@ -1,0 +1,16 @@
+# Local R sessions and credentials
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+.Renviron
+.env
+
+# macOS files
+.DS_Store
+
+# Local deployment metadata
+rsconnect/
+
+# Large raw synthetic inputs; processed app data is included
+/data/raw/

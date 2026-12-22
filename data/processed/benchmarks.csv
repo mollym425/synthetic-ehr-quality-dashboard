@@ -1,0 +1,5 @@
+metric,benchmark_source,geography,year,benchmark_value,benchmark_type,notes
+BP Control,Healthy People 2030 HDS-05,United States,2030 target,18.9,National target,"Adults with hypertension whose BP is controlled; HP2030 uses <130/<80 definition, so compare cautiously."
+A1C Poor Control,Healthy People 2030 D-03,United States,2030 target,11.6,National target,Adults with diagnosed diabetes who have A1C >9%; lower is better.
+Obesity,NCHS NHANES,United States,2021-2023,40.3,National prevalence,Adults age 20+ with obesity.
+Elevated PHQ,NCHS NHANES,United States,2021-2023,13.1,National prevalence,Adolescents and adults age 12+ with PHQ score >=10.
